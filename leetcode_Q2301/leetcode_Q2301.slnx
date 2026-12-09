@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="leetcode_Q2301.vcxproj" Id="327e5296-7e34-4d08-b812-1784c534ee21" />
+</Solution>
